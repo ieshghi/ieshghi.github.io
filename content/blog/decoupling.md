@@ -1,5 +1,5 @@
 ---
-title: "Post title"
+title: 'Decoupling'
 date: 2026-12-11
 math: true
 ---
