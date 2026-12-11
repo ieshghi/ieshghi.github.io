@@ -7,7 +7,7 @@ hugo mod tidy
 hugo mod vendor
 
 # Build the site
-hugo --minify
+hugo --minify --cleanDestinationDir
 
 # Move into public and set up gh-pages deployment
 cd public
