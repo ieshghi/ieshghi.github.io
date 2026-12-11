@@ -48,7 +48,18 @@ breadcrumbs = true
 name = "pubs"
 url = "pubs"
 
+[[params.menu]]
+name = "blog"
+url = "blog"
+
 # Syntax highligth on code blocks
 [markup]
 [markup.highlight]
 style = 'algol'
+
+# Pass $...$ and $$...$$ through Markdown untouched so KaTeX renders them
+[markup.goldmark.extensions.passthrough]
+enable = true
+[markup.goldmark.extensions.passthrough.delimiters]
+block = [['$$', '$$']]
+inline = [['$', '$']]
