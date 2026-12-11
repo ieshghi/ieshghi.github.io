@@ -1,3 +1,9 @@
+---
+title: "Post title"
+date: 2026-12-11
+math: true
+---
+
 What gives the hard sciences their unique sheen? An undergraduate in physics might think of himself as asking questions in a uniquely systematic and mathematically justified manner. In fact he might make fun of his friends who are in the social sciences, or worse, in the humanities, by telling them that what they study is somehow less academically rigorous. He might think of their questions as ill-defined and unknowable, not knowing the contingent nature of the truths he learns in class. He might think of himself as more logical than them, having not sat through the arid rationality of a lecture on analytic philosophy. He feels an unclear sense of superiority over them. Society has told him since he was little that “STEM leaders” were needed. He was encouraged and rewarded by parents and teachers for his choices, unlike his peers in American studies being questioned at home and politically under fire for taking part in a form of witchcraft known as critical theory. And while his academic sense of superiority is perhaps unjustified, it is completely rational, because he knows that ten years down the line he is going to have a job and that job will pay him hundreds of thousands of dollars a year.
 
 Materially speaking, the difference between hard science and the rest of academia is money. In the US, we train about 4 times as many PhDs in STEM as we do in all other fields combined[^1]. Culturally speaking we know this implicitly: when I decided to pursue a degree in theoretical physics, this was uncontroversial with my family because “if that doesn’t work out, you can always write software”. Even within academia this differential remains: the sciences receive massive amounts of funding relative to their humanities counterparts, just compare the biology research building with the philosophy department at your nearest university if you don’t believe me.
