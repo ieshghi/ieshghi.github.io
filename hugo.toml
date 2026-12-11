@@ -46,11 +46,11 @@ breadcrumbs = true
 
 [[params.menu]]
 name = "pubs"
-url = "pubs"
+url = "/pubs/"
 
 [[params.menu]]
 name = "blog"
-url = "blog"
+url = "/blog/"
 
 # Syntax highligth on code blocks
 [markup]
